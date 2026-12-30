@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZBVIP - Plateforme VIP</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#050914;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#080f20;
+ padding:25px;
+ text-align:center;
+ border-bottom:2px solid #087bff;
+}
+.logo{
+ font-size:42px;
+ font-weight:bold;
+ color:#1685ff;
+}
+main{
+ max-width:900px;
+ margin:40px auto;
+ padding:15px;
+}
+.hero{
+ background:linear-gradient(135deg,#101b30,#061a3d);
+ border:1px solid #1685ff;
+ border-radius:20px;
+ padding:40px 20px;
+ text-align:center;
+}
+h1{color:#1685ff}
+button{
+ background:#087bff;
+ color:white;
+ border:0;
+ padding:14px 25px;
+ border-radius:10px;
+ font-weight:bold;
+ cursor:pointer;
+}
+.plans{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+ margin-top:25px;
+}
+.plan{
+ background:#101b30;
+ border:1px solid #147cff;
+ border-radius:15px;
+ padding:20px;
+ text-align:center;
+}
+.price{
+ color:#1685ff;
+ font-size:24px;
+ font-weight:bold;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#8291aa;
+}
+@media(max-width:500px){
+ .plans{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">ZBVIP</div>
+ Vos tâches du jour, vos revenus au quotidien.
+</header>
+<main>
+ <section class="hero">
+  <h1>Bienvenue sur ZBVIP</h1>
+  <p>Découvrez notre plateforme de tâches vidéo.</p>
+  <p>Suivez vos activités et vos récompenses.</p>
+  <button onclick="alert('Bienvenue sur ZBVIP !')">
+   Découvrir
+  </button>
+ </section>
+
+ <h1>Nos Plans VIP</h1>
+ <div class="plans">
+  <div class="plan">
+   <h2>U1</h2>
+   <div class="price">5 000 Ar</div>
+   <p>Durée : 30 jours</p>
+  </div>
+  <div class="plan">
+   <h2>U2</h2>
+   <div class="price">15 000 Ar</div>
+   <p>Durée : 30 jours</p>
+  </div>
+  <div class="plan">
+   <h2>U3</h2>
+   <div class="price">30 000 Ar</div>
+   <p>Durée : 30 jours</p>
+  </div>
+  <div class="plan">
+   <h2>U4</h2>
+   <div class="price">58 000 Ar</div>
+   <p>Durée : 30 jours</p>
+  </div>
+ </div>
+</main>
+<footer>© 2026 ZBVIP</footer>
+</body>
+</html>
